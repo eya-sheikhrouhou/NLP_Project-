@@ -1,0 +1,10 @@
+Dataset,Model,Method,Diversity,MAUVE,Gen_Length,Coherence
+wikitext,distilgpt2,beam10,0.7,0.58,67.3,-0.5731321
+wikitext,distilgpt2,eps_k8_a0.7,3.93,2.1,87.34,-1.0316763
+wikitext,distilgpt2,greedy,1.02,1.19,73.22,-0.6930036
+wikitext,gpt2-medium,beam10,8.6,84.84,104.57,-0.6303852
+wikitext,gpt2-medium,greedy,9.44,3.98,101.8,-0.82583946
+wikitext,gpt2,beam10,2.27,2.02,101.6,-0.36465484
+wikitext,gpt2,eps_k8_a0.7,15.07,18.34,104.72,-1.065004
+wikitext,gpt2,greedy,2.64,2.9,106.1,-0.57660055
+wikitext,gpt2,topp095,87.39,83.49,104.6,-2.7179587

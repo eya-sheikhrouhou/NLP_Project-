@@ -1,0 +1,26 @@
+[
+    {
+        "diversity_dict": {
+            "reference_div": "92.11",
+            "prediction_diversity_list": [
+                "9.44"
+            ],
+            "prediction_div_mean": "9.44",
+            "prediction_div_std": "0.0"
+        },
+        "gen_length_dict": {
+            "gen_len_list": [
+                "101.8"
+            ],
+            "gen_len_mean": "101.8",
+            "gen_len_std": "0.0"
+        },
+        "mauve_dict": {
+            "mauve_score_list": [
+                "3.983640480554593"
+            ],
+            "mauve_mean": "3.98",
+            "mauve_std": "0.0"
+        }
+    }
+]
